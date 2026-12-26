@@ -4,5 +4,4 @@ pages_build_output_dir = "."
 
 [[kv_namespaces]]
 binding = "LTX_KV"
-id = "a803c3a1aed942e8b8435b6eb73765e3"
-preview_id = "3f268458897b4565a971a6f0d69a3848"
+id = "0282a3100157233e0cc3072cc3c208f9"
